@@ -1,0 +1,27 @@
+[dependency-groups]
+dev = [
+    "pyright>=1.1.414",
+    "ruff>=0.17.5",
+    "micropython-stdlib-stubs==1.28.*",
+]
+
+[tool.pyright]
+typeCheckingMode = "strict"
+pythonVersion = "3.8"
+include = ["peat_mos", "tests"]
+exclude = ["tests/typings"]
+ignore = ["tests/typings"]
+reportMissingModuleSource = "none"
+typeshedPath = ".venv/lib/python3.14/site-packages"
+
+[[tool.pyright.executionEnvironments]]
+root = "tests"
+extraPaths = [".", "tests/typings"]
+reportUnknownMemberType = "none"
+
+[tool.ruff]
+target-version = "py37"
+extend-exclude = ["tests/typings"]
+
+[tool.ruff.per-file-target-version]
+"typings/*.pyi" = "py38"
