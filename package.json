@@ -1,0 +1,15 @@
+{
+  "urls": [
+    ["peat_mos/pmtiles/__init__.py", "micropython/peat_mos/pmtiles/__init__.py"],
+    ["peat_mos/pmtiles/_api.py", "micropython/peat_mos/pmtiles/_api.py"],
+    ["peat_mos/pmtiles/_compression.py", "micropython/peat_mos/pmtiles/_compression.py"],
+    ["peat_mos/pmtiles/_directory.py", "micropython/peat_mos/pmtiles/_directory.py"],
+    ["peat_mos/pmtiles/_errors.py", "micropython/peat_mos/pmtiles/_errors.py"],
+    ["peat_mos/pmtiles/_header.py", "micropython/peat_mos/pmtiles/_header.py"],
+    ["peat_mos/pmtiles/_hilbert.py", "micropython/peat_mos/pmtiles/_hilbert.py"],
+    ["peat_mos/pmtiles/_reader.py", "micropython/peat_mos/pmtiles/_reader.py"],
+    ["peat_mos/pmtiles/_spec.py", "micropython/peat_mos/pmtiles/_spec.py"],
+    ["peat_mos/pmtiles/_tile_coordinate.py", "micropython/peat_mos/pmtiles/_tile_coordinate.py"],
+    ["peat_mos/pmtiles/_varint.py", "micropython/peat_mos/pmtiles/_varint.py"]
+  ]
+}
